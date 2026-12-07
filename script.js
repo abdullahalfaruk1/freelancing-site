@@ -3,6 +3,32 @@ const navLinks = document.getElementById('navLinks');
 menuToggle.addEventListener('click', () => navLinks.classList.toggle('show'));
 navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('show')));
 
+// Emerald Finance Dark (#0B1F1A) / Light (#F4FBF8) Theme Toggle
+const themeToggle = document.getElementById('themeToggle');
+const themeIcon = document.getElementById('themeIcon');
+const themeLabel = document.getElementById('themeLabel');
+
+function applyTheme(theme) {
+  if (theme === 'dark') {
+    document.documentElement.setAttribute('data-theme', 'dark');
+    themeIcon.textContent = '☀';
+    themeLabel.textContent = 'Light';
+  } else {
+    document.documentElement.removeAttribute('data-theme');
+    themeIcon.textContent = '☾';
+    themeLabel.textContent = 'Dark';
+  }
+  localStorage.setItem('workgrid-emerald-theme', theme);
+}
+
+const savedTheme = localStorage.getItem('workgrid-emerald-theme') || 'light';
+applyTheme(savedTheme);
+
+themeToggle.addEventListener('click', () => {
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  applyTheme(isDark ? 'light' : 'dark');
+});
+
 document.getElementById('searchForm').addEventListener('submit', event => {
   event.preventDefault();
   const query = document.getElementById('jobSearch').value.trim().toLowerCase();
