@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111326">
+  <title>Workgrid | Work better, together</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>✦ &nbsp;A better way to work together</span><span>Built for independent talent and ambitious teams ↗</span></div>
+  <header class="navbar container">
+    <a class="logo" href="#">▦ workgrid<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav id="navLinks">
+      <a href="#jobs">Find work</a><a href="#talent">Find talent</a><a href="#how">How it works</a><a href="#protection">Work protection</a>
+      <button class="login" data-demo="Login">Log in</button><button class="primary small" data-demo="Sign up">Get started ↗</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> THE FREELANCE WORKSPACE</div>
+        <h1>Good work starts<br>with <em>good people.</em></h1>
+        <p class="lead">Find the right talent, land meaningful projects, and keep every detail in one trusted workspace.</p>
+        <form class="searchbar" id="searchForm">
+          <span>⌕</span><input id="jobSearch" type="search" placeholder="Try “UI designer” or “React developer”">
+          <button class="primary" type="submit">Explore jobs ↗</button>
+        </form>
+        <div class="proof"><div class="avatars"><b>JD</b><b>AM</b><b>SK</b><b>+</b></div><div><strong>Built for work that matters</strong><small>One place for projects, people and progress.</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="float-note note-top"><b class="check">✓</b><div><strong>Milestone approved</strong><small>Project delivery · Just now</small></div></div>
+        <div class="dashboard">
+          <div class="dash-heading"><div><small>YOUR WORKSPACE</small><h3>Project overview</h3></div><span class="live">● Live</span></div>
+          <div class="project"><b class="project-icon">✳</b><div><strong>Website redesign</strong><small>Northstar Studio · #WG-2048</small></div><span class="status">In progress</span></div>
+          <div class="progress-title"><span>Project progress</span><b>72%</b></div><div class="progress"><i></i></div>
+          <div class="milestones">
+            <div><b class="done">✓</b><p><strong>Discovery & strategy</strong><small>Completed · $300</small></p></div>
+            <div><b class="done">✓</b><p><strong>Visual direction</strong><small>Approved · $450</small></p></div>
+            <div><b class="current">3</b><p><strong>Final development</strong><small>In progress · $650</small></p></div>
+          </div>
+          <div class="escrow"><span>♢</span><div><strong>Milestone protected</strong><small>Funds held securely in demo escrow</small></div><b>$650</b></div>
+        </div>
+        <div class="float-note note-bottom"><b class="spark">✦</b><div><strong>Great teamwork!</strong><small>Everything in sync</small></div></div>
+      </div>
+    </section>
+
+    <section class="stats container">
+      <div><strong>One workspace</strong><small>From first message to final delivery</small></div><div><strong>Clear milestones</strong><small>Know what happens next</small></div><div><strong>Fair protection</strong><small>Transparent project records</small></div><div><strong>Made for teams</strong><small>Clients and freelancers together</small></div>
+    </section>
+
+    <section class="section container" id="categories">
+      <div class="section-head"><div><div class="eyebrow">EXPLORE OPPORTUNITIES</div><h2>Find work that fits <em>your talent.</em></h2><p>Great projects are out there. Find the category that feels right.</p></div><a class="link" href="#jobs">Browse all jobs ↗</a></div>
+      <div class="category-grid">
+        <a class="category" href="#jobs"><b>✳</b><strong>Design & Creative</strong><small>1,240+ jobs</small><span>↗</span></a>
+        <a class="category" href="#jobs"><b>⌘</b><strong>Development & IT</strong><small>2,800+ jobs</small><span>↗</span></a>
+        <a class="category" href="#jobs"><b>◈</b><strong>Writing & Content</strong><small>860+ jobs</small><span>↗</span></a>
+        <a class="category" href="#jobs"><b>▧</b><strong>Marketing</strong><small>1,100+ jobs</small><span>↗</span></a>
+        <a class="category" href="#jobs"><b>◎</b><strong>Business</strong><small>540+ jobs</small><span>↗</span></a>
+        <a class="category" href="#jobs"><b>✦</b><strong>AI Services</strong><small>720+ jobs</small><span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="jobs-section" id="jobs"><div class="container section">
+      <div class="section-head"><div><div class="eyebrow">FRESH OPPORTUNITIES</div><h2>Projects worth <em>your time.</em></h2><p>Explore sample opportunities from the Workgrid marketplace.</p></div><a class="link" href="#jobs">View all projects ↗</a></div>
+      <div class="job-grid" id="jobGrid">
+        <article class="job-card" data-search="design creative figma ui ux dashboard"><div class="job-top"><b class="job-icon lavender">✳</b><small>5 days ago</small></div><label>DESIGN & CREATIVE</label><h3>Redesign a clean SaaS dashboard in Figma</h3><p>Looking for a product designer to improve the user experience of our analytics platform.</p><div class="tags"><span>Figma</span><span>UI/UX</span><span>Dashboard</span></div><div class="job-bottom"><div><small>PROJECT BUDGET</small><strong>$450 – $700</strong></div><button class="arrow-btn" data-demo="Project details">↗</button></div></article>
+        <article class="job-card" data-search="development react typescript tailwind landing page"><div class="job-top"><b class="job-icon peach">⌘</b><small>2 hours ago</small></div><label>DEVELOPMENT</label><h3>Build a responsive React landing page</h3><p>A fast, accessible marketing website with reusable components and a polished mobile layout.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Tailwind</span></div><div class="job-bottom"><div><small>PROJECT BUDGET</small><strong>$800 – $1,200</strong></div><button class="arrow-btn" data-demo="Project details">↗</button></div></article>
+        <article class="job-card" data-search="writing content copywriting seo saas"><div class="job-top"><b class="job-icon mint">◈</b><small>1 day ago</small></div><label>WRITING & CONTENT</label><h3>Write website copy for a new tech brand</h3><p>Create clear homepage and product page copy for an early-stage software company.</p><div class="tags"><span>Copywriting</span><span>SEO</span><span>SaaS</span></div><div class="job-bottom"><div><small>PROJECT BUDGET</small><strong>$180 – $300</strong></div><button class="arrow-btn" data-demo="Project details">↗</button></div></article>
+      </div><p class="no-results" id="noResults">No sample jobs match that search. Try another keyword.</p>
+    </div></section>
+
+    <section class="talent container" id="talent">
+      <div><div class="eyebrow">FOR CLIENTS & TEAMS</div><h2>Meet people who<br>make things <em>happen.</em></h2><p>Discover skilled professionals, compare their work, and build a team you can count on. Keep conversations, contracts and delivery in one place.</p><ul><li>✓ &nbsp;Review skills and portfolios</li><li>✓ &nbsp;Compare proposals with clarity</li><li>✓ &nbsp;Work together in a shared space</li></ul><button class="dark-button" data-demo="Freelancer directory">Explore freelancer profiles ↗</button></div>
+      <div class="talent-art"><div class="profile profile-one"><b class="person purple">MC</b><div><strong>Maya Chen</strong><small>Product Designer</small><span>★ 4.9 · 28 projects</span></div><label>✓ Verified</label></div><div class="center-people">◎<strong>Better together.</strong><small>Find your next great collaborator.</small></div><div class="profile profile-two"><b class="person orange">RK</b><div><strong>Ryan Kim</strong><small>Full-stack Developer</small><span>★ 5.0 · 41 projects</span></div><label>✓ Verified</label></div></div>
+    </section>
+
+    <section class="protection" id="protection"><div class="container protection-inner"><div><div class="eyebrow light">WORK WITH CONFIDENCE</div><h2>Clarity at every step.<br><em>Protection built in.</em></h2><p>Agree on the work. Break it into milestones. Keep a clear record of progress, delivery and decisions.</p><a class="white-button" href="#how">See how it works ↗</a></div><div class="protection-list"><div><b>♢</b><section><strong>Milestone-based escrow</strong><small>Funds are held until the agreed review and approval process.</small></section></div><div><b>▤</b><section><strong>Project conversations</strong><small>Keep important decisions and updates with the project.</small></section></div><div><b>▦</b><section><strong>One shared workspace</strong><small>Track tasks, files, versions and project activity together.</small></section></div></div></div></section>
+
+    <section class="section container" id="how"><div class="center-head"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>From hello to <em>all done.</em></h2><p>A clear process helps everyone do their best work.</p></div><div class="steps"><article><b>01</b><h3>Find your match</h3><p>Clients post a project. Freelancers send proposals that explain their plan and price.</p></article><article><b>02</b><h3>Agree on the work</h3><p>Choose a freelancer, set the contract and divide the project into clear milestones.</p></article><article><b>03</b><h3>Make progress</h3><p>Share updates, manage tasks and deliver files in one project workspace.</p></article><article><b>04</b><h3>Approve & complete</h3><p>Review the work, approve milestones and close the project with a clear record.</p></article></div></section>
+
+    <section class="cta container"><div><div class="eyebrow light">YOUR NEXT PROJECT STARTS HERE</div><h2>Make good work happen<br>with <em>Workgrid.</em></h2><p>Bring great people and meaningful projects together.</p></div><button class="white-button" data-demo="Account registration">Create your free account ↗</button></section>
+  </main>
+  <footer><div class="container footer-main"><a class="logo" href="#">▦ workgrid<span>.</span></a><p>Work better, together. A shared space for independent talent and ambitious teams.</p><small>© 2026 Workgrid. Student project demo.</small></div><div class="container disclaimer">Prototype notice: job listings, profiles, wallet amounts and escrow status are sample data. No real accounts, payments or fund transfers are active.</div></footer>
+
+  <button class="chat-launch" id="chatLaunch" aria-label="Open chatbot">☏<i></i></button>
+  <section class="chat-window" id="chatWindow" aria-label="Workgrid chatbot">
+    <div class="chat-header"><b class="bot-icon">✦</b><div><strong>Grid Assistant</strong><small>● Usually replies instantly</small></div><button id="chatClose" aria-label="Close chatbot">×</button></div>
+    <div class="chat-messages" id="chatMessages"><div class="bot-message">Hi there! I’m Grid, your Workgrid assistant. I can help you understand how projects, proposals and milestone protection work.</div><div class="quick-questions"><button>How does escrow work?</button><button>How do I post a job?</button><button>What are milestones?</button></div></div>
+    <form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Ask me anything..." autocomplete="off"><button type="submit">➤</button></form>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
